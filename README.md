@@ -16,7 +16,7 @@ Este proyecto es un crud simple para manejo de empleados con JAVA, THYMELEAF Y P
 
 1. Clonar el repository:
    ```
-   git clone [https://github.com/kamaro600/crudempleadospython.git](https://github.com/kamaro600/crud-java-postgres.git)
+   git clone https://github.com/kamaro600/crud-java-postgres.git
    cd crud-java-postgres
    ```
 
@@ -25,6 +25,6 @@ Este proyecto es un crud simple para manejo de empleados con JAVA, THYMELEAF Y P
    docker-compose up --build
    ```
 
-4. Accede a la aplicacion en `[http://localhost:8080](http://localhost:8080/)`.
+4. Accede a la aplicacion en `http://localhost:8080/`.
 
 
